@@ -21,7 +21,7 @@
                 "open_issues": 291,
                 "owner": "Wilfred",
                 "repo": "difftastic",
-                "stars": 26280,
+                "stars": 26287,
                 "topics": [
                   "diff",
                   "tree-sitter"
@@ -41,7 +41,7 @@
                 "id": 275508429,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-27T14:44:16Z",
+                "last_commit": "2026-11-28T13:55:46Z",
                 "open_issues": 34,
                 "owner": "afnanenayet",
                 "repo": "diffsitter",
@@ -72,7 +72,7 @@
                 "open_issues": 11,
                 "owner": "GumTreeDiff",
                 "repo": "gumtree",
-                "stars": 1341,
+                "stars": 1340,
                 "topics": [
                   "abstract-syntax-tree",
                   "diff",
@@ -138,11 +138,11 @@
                 "id": 193526915,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-27T20:53:21Z",
-                "open_issues": 507,
+                "last_commit": "2026-11-28T19:08:32Z",
+                "open_issues": 506,
                 "owner": "dandavison",
                 "repo": "delta",
-                "stars": 32888,
+                "stars": 32911,
                 "topics": [
                   "color-themes",
                   "delta",
@@ -364,7 +364,7 @@
             "open_issues": 27,
             "owner": "trailofbits",
             "repo": "graphtage",
-            "stars": 2494,
+            "stars": 2495,
             "topics": [
               "command-line-tool",
               "diff",
@@ -658,7 +658,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:56:40.334Z",
+    "last_updated": "2026-11-29T03:55:21.794Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome tools that show differences between files and folders.",
