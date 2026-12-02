@@ -21,7 +21,7 @@
                 "open_issues": 293,
                 "owner": "Wilfred",
                 "repo": "difftastic",
-                "stars": 26307,
+                "stars": 26337,
                 "topics": [
                   "diff",
                   "tree-sitter"
@@ -41,11 +41,11 @@
                 "id": 275508429,
                 "language": "Rust",
                 "license": "MIT",
-                "last_commit": "2026-11-30T16:37:09Z",
+                "last_commit": "2026-12-01T23:28:56Z",
                 "open_issues": 33,
                 "owner": "afnanenayet",
                 "repo": "diffsitter",
-                "stars": 2411,
+                "stars": 2412,
                 "topics": [
                   "ast",
                   "diff",
@@ -139,10 +139,10 @@
                 "language": "Rust",
                 "license": "MIT",
                 "last_commit": "2026-11-30T16:03:22Z",
-                "open_issues": 495,
+                "open_issues": 496,
                 "owner": "dandavison",
                 "repo": "delta",
-                "stars": 32963,
+                "stars": 33009,
                 "topics": [
                   "color-themes",
                   "delta",
@@ -173,7 +173,7 @@
                 "open_issues": 3,
                 "owner": "so-fancy",
                 "repo": "diff-so-fancy",
-                "stars": 18130,
+                "stars": 18129,
                 "topics": [
                   "diff",
                   "diff-highlight",
@@ -201,7 +201,7 @@
                 "open_issues": 28,
                 "owner": "jeffkaufman",
                 "repo": "icdiff",
-                "stars": 4396,
+                "stars": 4397,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:04:12.918Z"
@@ -222,7 +222,7 @@
                 "open_issues": 18,
                 "owner": "banga",
                 "repo": "git-split-diffs",
-                "stars": 2749,
+                "stars": 2750,
                 "topics": [
                   "diffs",
                   "difftool",
@@ -298,7 +298,7 @@
                 "open_issues": 14,
                 "owner": "mookid",
                 "repo": "diffr",
-                "stars": 621,
+                "stars": 622,
                 "topics": [
                   "code-review",
                   "console",
@@ -324,7 +324,7 @@
                 "open_issues": 4,
                 "owner": "walles",
                 "repo": "riff",
-                "stars": 535,
+                "stars": 536,
                 "topics": [
                   "console-color",
                   "console-tool",
@@ -391,7 +391,7 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2026-11-29T07:56:30Z",
-            "open_issues": 22,
+            "open_issues": 23,
             "owner": "josephburnett",
             "repo": "jd",
             "stars": 2306,
@@ -420,7 +420,7 @@
             "open_issues": 76,
             "owner": "homeport",
             "repo": "dyff",
-            "stars": 1907,
+            "stars": 1910,
             "topics": [
               "bosh",
               "diff",
@@ -510,7 +510,7 @@
             "open_issues": 47,
             "owner": "paulfitz",
             "repo": "daff",
-            "stars": 934,
+            "stars": 935,
             "topics": [
               "comparing-tables",
               "csv",
@@ -615,7 +615,7 @@
             "id": 48683075,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T04:07:34Z",
+            "last_commit": "2026-12-02T17:34:45Z",
             "open_issues": 27,
             "owner": "JakeWharton",
             "repo": "diffuse",
@@ -658,7 +658,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T12:10:29.494Z",
+    "last_updated": "2026-12-02T18:29:40.128Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome tools that show differences between files and folders.",
